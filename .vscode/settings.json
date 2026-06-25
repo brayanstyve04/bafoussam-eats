@@ -1,0 +1,14 @@
+{
+    "chat.tools.terminal.autoApprove": {
+        "flutter": true,
+        "C:\\Users\\MR": true,
+        "/^cmd /c \"cd /d c:\\\\Users\\\\MR TSAKOU\\\\Music\\\\stitch_restaurant_bafoussam_mobile_app\\\\bafoussam_eats_app && flutter test test/widget_test\\.dart --reporter expanded\"$/": {
+            "approve": true,
+            "matchCommandLine": true
+        },
+        "/^cmd /c \"cd /d c:\\\\Users\\\\MR TSAKOU\\\\Music\\\\stitch_restaurant_bafoussam_mobile_app\\\\bafoussam_eats_app && flutter analyze\"$/": {
+            "approve": true,
+            "matchCommandLine": true
+        }
+    }
+}
